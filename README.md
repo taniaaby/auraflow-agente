@@ -164,6 +164,6 @@ El proyecto está desplegado como **Web Service** en Render, conectado directame
 
 ---
 
-## 👤 Autor
+## 👤 Autor/a
 
-Proyecto desarrollado por Tania — 2026.
+Proyecto desarrollado por Tania Orantes— 2026.
